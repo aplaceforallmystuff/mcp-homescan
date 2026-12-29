@@ -29,7 +29,7 @@ If you're managing a home or small office network, this MCP server lets you:
 
 ## Prerequisites
 
-- Node.js 18+
+- Node.js 22.12.0 or later
 - macOS or Linux (uses `arp` command)
 - Network access to local subnet
 
